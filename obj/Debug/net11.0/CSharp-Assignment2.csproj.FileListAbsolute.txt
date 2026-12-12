@@ -1,0 +1,17 @@
+D:\projcet\CSharp-Assignment2\bin\Debug\net11.0\CSharp-Assignment2.exe
+D:\projcet\CSharp-Assignment2\bin\Debug\net11.0\CSharp-Assignment2.deps.json
+D:\projcet\CSharp-Assignment2\bin\Debug\net11.0\CSharp-Assignment2.runtimeconfig.json
+D:\projcet\CSharp-Assignment2\bin\Debug\net11.0\CSharp-Assignment2.runtimeconfig.dev.json
+D:\projcet\CSharp-Assignment2\bin\Debug\net11.0\CSharp-Assignment2.dll
+D:\projcet\CSharp-Assignment2\bin\Debug\net11.0\CSharp-Assignment2.pdb
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-Assignment2.GeneratedMSBuildEditorConfig.editorconfig
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-Assignment2.AssemblyInfoInputs.cache
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-Assignment2.AssemblyInfo.cs
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-Assignment2.csproj.CoreCompileInputs.cache
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-Assignment2.sourcelink.json
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-Assignment2.dll
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\refint\CSharp-Assignment2.dll
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-Assignment2.pdb
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-Assignment2.genruntimeconfig.cache
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\ref\CSharp-Assignment2.dll
+D:\projcet\CSharp-Assignment2\obj\Debug\net11.0\CSharp-A.BB0F636D.Up2Date
